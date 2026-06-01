@@ -1,0 +1,151 @@
+.profile-manager {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 600px;
+}
+
+.create-profile-form {
+  padding: 1.5rem;
+  background: rgba(74, 158, 255, 0.08);
+  border: 1px solid rgba(74, 158, 255, 0.2);
+  border-radius: 8px;
+}
+
+.create-profile-form h3 {
+  margin: 0 0 1.5rem;
+  color: #e0e0e0;
+  font-size: 1.1rem;
+}
+
+.create-profile-form .form-group {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.create-profile-form input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(74, 158, 255, 0.3);
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.create-profile-form input:focus {
+  outline: none;
+  border-color: #4a9eff;
+  background: rgba(74, 158, 255, 0.1);
+  box-shadow: 0 0 12px rgba(74, 158, 255, 0.2);
+}
+
+.create-profile-form input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.create-profile-form button {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #4a9eff, #2ecc71);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.create-profile-form button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(74, 158, 255, 0.3);
+}
+
+.create-profile-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: rgba(76, 200, 76, 0.1);
+  border-left: 3px solid #4cc84c;
+  border-radius: 4px;
+  color: #99ff99;
+  font-size: 0.9rem;
+}
+
+.profiles-list {
+  padding: 1.5rem;
+  background: rgba(15, 52, 96, 0.4);
+  border: 1px solid rgba(74, 158, 255, 0.1);
+  border-radius: 8px;
+}
+
+.profiles-list h3 {
+  margin: 0 0 1.5rem;
+  color: #e0e0e0;
+  font-size: 1.1rem;
+}
+
+.profiles-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.profile-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(74, 158, 255, 0.1);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.profile-item:hover {
+  background: rgba(74, 158, 255, 0.1);
+  border-color: rgba(74, 158, 255, 0.3);
+}
+
+.profile-info h4 {
+  margin: 0 0 0.5rem;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+.profile-info p {
+  margin: 0;
+  color: #808080;
+  font-size: 0.85rem;
+}
+
+.delete-btn {
+  padding: 0.4rem 0.8rem;
+  background: rgba(255, 76, 76, 0.2);
+  border: 1px solid rgba(255, 76, 76, 0.4);
+  border-radius: 4px;
+  color: #ff9999;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.delete-btn:hover {
+  background: rgba(255, 76, 76, 0.3);
+  border-color: rgba(255, 76, 76, 0.6);
+}
+
+.empty {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #808080;
+}
