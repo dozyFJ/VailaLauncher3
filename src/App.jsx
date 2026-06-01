@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { createClient } from '@supabase/supabase-js';
-import Launcher from './components/Launcher';
+import MainLauncher from './components/MainLauncher';
 import LoginForm from './components/LoginForm';
 import './App.css';
 
@@ -37,5 +37,5 @@ export default function App() {
     );
   }
 
-  return session ? <Launcher session={session} /> : <LoginForm />;
+  return session ? <MainLauncher session={session} /> : <LoginForm />;
 }
